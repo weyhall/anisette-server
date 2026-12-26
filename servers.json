@@ -3,7 +3,7 @@
     {
       "name": "My NAS (Tailscale)",
       "address": "http://100.91.155.91:6970",
-      "kind": 2
+      "kind": 1
     }
   ]
 }
